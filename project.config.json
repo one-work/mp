@@ -59,5 +59,6 @@
   "packOptions": {
     "ignore": [],
     "include": []
-  }
+  },
+  "appid": "wx4dedfa19878045a1"
 }
